@@ -1,0 +1,4 @@
+Attach InventoryComponent to player
+Use AddItem() when looting
+Use RemoveItem() when consuming
+Supports stacking items

@@ -1,0 +1,4 @@
+Attach to player
+Call AddXP() after kills or quests
+Call AddGold() for rewards
+Handles auto level progression
