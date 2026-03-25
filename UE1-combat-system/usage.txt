@@ -1,0 +1,3 @@
+Attach CombatComponent to character
+Call Attack() on input
+Handles cooldown automatically

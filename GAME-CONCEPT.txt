@@ -1,0 +1,12 @@
+Game Concept
+
+A dark open-world survival game where players explore a destroyed land filled with creatures and hidden dangers.
+
+Core Systems:
+- Combat system (melee + abilities)
+- AI animals , Enemy, Partners or Tactical Devices with behavior patterns
+- Movement system (Eg: dash, sprint, jump)
+- Loot and progression system
+
+Goal:
+Build a scalable open-world experience combining survival, exploration, and combat.

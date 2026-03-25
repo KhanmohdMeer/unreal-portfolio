@@ -1,2 +1,1 @@
-# unreal-portfolio
-Unreal Engine C++ gameplay systems portfolio including combat, AI behavior, movement, loot, abilities, and interaction mechanics.
+Unreal Engine C++ gameplay systems portfolio showcasing combat, AI, movement, abilities, loot systems, and interactive mechanics.

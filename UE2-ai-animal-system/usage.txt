@@ -1,0 +1,3 @@
+Assign AIController to animal pawn
+Automatically chases player
+Basic behavior: Idle → Chase

@@ -1,0 +1,51 @@
+# ----------------------
+# Unreal Engine
+# ----------------------
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# ----------------------
+# Visual Studio
+# ----------------------
+.vs/
+*.VC.db
+*.VC.opendb
+*.sln
+*.suo
+*.opensdf
+
+# ----------------------
+# Build files
+# ----------------------
+Build/
+
+# ----------------------
+# OS Files
+# ----------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------
+# Logs
+# ----------------------
+*.log
+
+# ----------------------
+# User-specific files
+# ----------------------
+*.user
+*.userprefs
+
+# ----------------------
+# Ignore packaged builds
+# ----------------------
+*.exe
+*.dll
+
+# ----------------------
+# IDE
+# ----------------------
+.vscode/
+.idea/
