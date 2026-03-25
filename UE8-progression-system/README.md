@@ -1,21 +1,21 @@
 # UE8 – Progression System (XP & Currency)
 
 ## Overview
-Handles player progression including experience points and in-game currency.
+Manages player leveling, experience gain, and in-game currency.
 
 ## Features
-- XP gain system
-- Level progression logic
-- Currency tracking
+- XP accumulation
+- Level-up logic
+- Dynamic XP scaling
+- Gold tracking
 
-## Implementation
-- XP thresholds for leveling
-- Scalable progression design
+## Technical
+- Loop-based level-up system
+- Scalable XP formula (XPToNext = base + level scaling)
+- Timer/event driven integration
 
-## Use Case in Game
-Drives player growth, rewards, and long-term engagement.
+## Game Integration
+Controls player growth, rewards, and long-term progression.
 
-## Future Improvements
-- Skill tree system
-- Economy balancing
-- UI feedback
+## Status
+Core system complete. UI feedback and balancing in progress.

@@ -1,21 +1,20 @@
 # UE7 – Inventory System
 
 ## Overview
-Manages player inventory including item storage and usage.
+Handles player item storage, stacking, and usage within the game.
 
 ## Features
-- Item storage system
-- Add/remove items
-- Extendable UI integration
+- Add / Remove items
+- Item stacking
+- Lightweight data structure
 
-## Implementation
-- Array-based item tracking
-- Structured for scalability
+## Technical
+- Implemented using ActorComponent
+- Uses struct-based item storage (FItem)
+- Dynamic array for scalability
 
-## Use Case in Game
-Handles player items, loot collection, and equipment.
+## Game Integration
+Used for loot collection, crafting materials, and equipment handling.
 
-## Future Improvements
-- UI inventory system
-- Drag & drop
-- Equipment system
+## Status
+Core functionality implemented. UI and equipment system planned.
